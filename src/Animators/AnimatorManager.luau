@@ -304,6 +304,10 @@ return function(Content: Types.PlayableType, WaitTime: number,parentAbs: Vector2
                             if Denominator > 0 then
                                 BoxWidth = math.max(X, Ink / Denominator);
                             end
+                            local WordX = Content.WordInstance.AbsoluteSize.X;
+                            if WordX > 0 then
+                                BoxWidth += 1 / WordX;
+                            end
                             Txt.Position = ud2f( Content.PrevCharX + (BoxWidth/2),.5);
                             Content.PrevCharX = cumulativeX;
                             Txt.TextScaled = true;

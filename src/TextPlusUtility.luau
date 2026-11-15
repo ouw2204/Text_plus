@@ -20,7 +20,7 @@ function module.MeasureBounds(Label: TextLabel): Vector2
     local Text = Label.Text;
     local Bounds = Label.TextBounds;
     if Text == "" or string.match(Text,"^%s+$") == nil then
-        return Bounds;
+        return Vector2.new(math.ceil(Bounds.X),Bounds.Y);
     end
     Label.Text = WhitespaceProbe..Text..WhitespaceProbe;
     local Probed = Label.TextBounds;
@@ -28,7 +28,7 @@ function module.MeasureBounds(Label: TextLabel): Vector2
     local ProbesOnly = Label.TextBounds.X;
     Label.Text = Text;
     local Width = math.max(Probed.X - ProbesOnly,0);
-    return Vector2.new(Width,math.max(Probed.Y,Bounds.Y));
+    return Vector2.new(math.ceil(Width),math.max(Probed.Y,Bounds.Y));
 end
 
 function module.splitWordsAndSpaces(input: string): ({string},number)
