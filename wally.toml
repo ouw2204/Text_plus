@@ -1,6 +1,7 @@
 [package]
 name = "ouw2204/textplus"
 version = "1.3.12"
+license = "MIT"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 

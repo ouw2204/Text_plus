@@ -25,3 +25,7 @@ Download the latest release from the [GitHub Releases page](https://github.com/m
 ### Roblox
 
 [Get Text+ from the Roblox Creator Marketplace.](https://create.roblox.com/store/asset/119888071514848/TextPlus)
+
+## License
+
+Text+ is released under the [MIT License](LICENSE).
